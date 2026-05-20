@@ -1,0 +1,14 @@
+Y:\c#\Practice_Program_c#\bin\Debug\net8.0\Practice_Program_c#.exe
+Y:\c#\Practice_Program_c#\bin\Debug\net8.0\Practice_Program_c#.deps.json
+Y:\c#\Practice_Program_c#\bin\Debug\net8.0\Practice_Program_c#.runtimeconfig.json
+Y:\c#\Practice_Program_c#\bin\Debug\net8.0\Practice_Program_c#.dll
+Y:\c#\Practice_Program_c#\bin\Debug\net8.0\Practice_Program_c#.pdb
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.GeneratedMSBuildEditorConfig.editorconfig
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.AssemblyInfoInputs.cache
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.AssemblyInfo.cs
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.csproj.CoreCompileInputs.cache
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.dll
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\refint\Practice_Program_c#.dll
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.pdb
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\Practice_Program_c#.genruntimeconfig.cache
+Y:\c#\Practice_Program_c#\obj\Debug\net8.0\ref\Practice_Program_c#.dll

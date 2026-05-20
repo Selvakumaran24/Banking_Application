@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Practice_Program_c#": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
